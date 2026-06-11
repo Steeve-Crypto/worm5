@@ -1,0 +1,498 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-06-11">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="infected" type="boolean" />
+      <attribute id="1" title="type" type="string" />
+      <attribute id="2" title="interaction" type="string" />
+    </attributes>
+    <nodes>
+      <node id="iot_node_000" label="iot_node_000">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_001" label="iot_node_001">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_002" label="iot_node_002">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_003" label="iot_node_003">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_004" label="iot_node_004">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_005" label="iot_node_005">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_006" label="iot_node_006">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_007" label="iot_node_007">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_008" label="iot_node_008">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_009" label="iot_node_009">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_010" label="iot_node_010">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_011" label="iot_node_011">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_012" label="iot_node_012">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_013" label="iot_node_013">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_014" label="iot_node_014">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_015" label="iot_node_015">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_016" label="iot_node_016">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_017" label="iot_node_017">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_018" label="iot_node_018">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_019" label="iot_node_019">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_020" label="iot_node_020">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_021" label="iot_node_021">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_022" label="iot_node_022">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_023" label="iot_node_023">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_024" label="iot_node_024">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_025" label="iot_node_025">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_026" label="iot_node_026">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_027" label="iot_node_027">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_028" label="iot_node_028">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_029" label="iot_node_029">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_030" label="iot_node_030">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_031" label="iot_node_031">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_032" label="iot_node_032">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_033" label="iot_node_033">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_034" label="iot_node_034">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="sensor" />
+        </attvalues>
+      </node>
+      <node id="iot_node_035" label="iot_node_035">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="iot_node_036" label="iot_node_036">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_037" label="iot_node_037">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="router" />
+        </attvalues>
+      </node>
+      <node id="iot_node_038" label="iot_node_038">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="camera" />
+        </attvalues>
+      </node>
+      <node id="iot_node_039" label="iot_node_039">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="iot" />
+        </attvalues>
+      </node>
+      <node id="raza_cnc_hub" label="raza_cnc_hub">
+        <attvalues>
+          <attvalue for="0" value="true" />
+          <attvalue for="1" value="cnc" />
+        </attvalues>
+      </node>
+      <node id="honeypot_00" label="honeypot_00">
+        <attvalues>
+          <attvalue for="0" value="false" />
+          <attvalue for="1" value="honeypot" />
+          <attvalue for="2" value="medium" />
+        </attvalues>
+      </node>
+      <node id="honeypot_01" label="honeypot_01">
+        <attvalues>
+          <attvalue for="0" value="false" />
+          <attvalue for="1" value="honeypot" />
+          <attvalue for="2" value="medium" />
+        </attvalues>
+      </node>
+      <node id="honeypot_02" label="honeypot_02">
+        <attvalues>
+          <attvalue for="0" value="false" />
+          <attvalue for="1" value="honeypot" />
+          <attvalue for="2" value="medium" />
+        </attvalues>
+      </node>
+      <node id="honeypot_03" label="honeypot_03">
+        <attvalues>
+          <attvalue for="0" value="false" />
+          <attvalue for="1" value="honeypot" />
+          <attvalue for="2" value="medium" />
+        </attvalues>
+      </node>
+      <node id="honeypot_04" label="honeypot_04">
+        <attvalues>
+          <attvalue for="0" value="false" />
+          <attvalue for="1" value="honeypot" />
+          <attvalue for="2" value="medium" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="iot_node_000" target="iot_node_025" id="0" weight="0.3248790462466713" />
+      <edge source="iot_node_000" target="iot_node_011" id="1" weight="0.4660615155549195" />
+      <edge source="iot_node_000" target="iot_node_016" id="2" weight="0.721333083989143" />
+      <edge source="iot_node_000" target="iot_node_003" id="3" weight="0.5232721838718487" />
+      <edge source="iot_node_000" target="iot_node_005" id="4" weight="0.3041879812073305" />
+      <edge source="iot_node_000" target="raza_cnc_hub" id="5" weight="0.9" />
+      <edge source="iot_node_000" target="honeypot_00" id="6" weight="0.6" />
+      <edge source="iot_node_000" target="honeypot_01" id="7" weight="0.6" />
+      <edge source="iot_node_000" target="honeypot_04" id="8" weight="0.6" />
+      <edge source="iot_node_001" target="iot_node_039" id="9" weight="0.4318913150574422" />
+      <edge source="iot_node_001" target="iot_node_030" id="10" weight="0.9238615787573905" />
+      <edge source="iot_node_001" target="iot_node_013" id="11" weight="0.8289857491559414" />
+      <edge source="iot_node_001" target="iot_node_021" id="12" weight="0.921170511303044" />
+      <edge source="iot_node_001" target="raza_cnc_hub" id="13" weight="0.9" />
+      <edge source="iot_node_002" target="iot_node_018" id="14" weight="0.3948136953184974" />
+      <edge source="iot_node_002" target="iot_node_013" id="15" weight="0.916726996859978" />
+      <edge source="iot_node_002" target="iot_node_033" id="16" weight="0.932019838301889" />
+      <edge source="iot_node_002" target="raza_cnc_hub" id="17" weight="0.9" />
+      <edge source="iot_node_002" target="honeypot_00" id="18" weight="0.6" />
+      <edge source="iot_node_002" target="honeypot_04" id="19" weight="0.6" />
+      <edge source="iot_node_003" target="iot_node_036" id="20" weight="0.9650461167570159" />
+      <edge source="iot_node_003" target="iot_node_019" id="21" weight="0.9591070625741034" />
+      <edge source="iot_node_003" target="iot_node_015" id="22" weight="0.6217759356945725" />
+      <edge source="iot_node_003" target="iot_node_033" id="23" weight="0.9677933702520836" />
+      <edge source="iot_node_003" target="iot_node_009" id="24" weight="0.7023331816682474" />
+      <edge source="iot_node_003" target="iot_node_038" id="25" weight="0.8079833362298059" />
+      <edge source="iot_node_003" target="raza_cnc_hub" id="26" weight="0.9" />
+      <edge source="iot_node_003" target="honeypot_02" id="27" weight="0.6" />
+      <edge source="iot_node_004" target="iot_node_024" id="28" weight="0.8140250244538156" />
+      <edge source="iot_node_004" target="iot_node_011" id="29" weight="0.5211873474051552" />
+      <edge source="iot_node_004" target="iot_node_016" id="30" weight="0.35663765342846554" />
+      <edge source="iot_node_004" target="iot_node_012" id="31" weight="0.8070336244844547" />
+      <edge source="iot_node_004" target="iot_node_029" id="32" weight="0.6337863746616152" />
+      <edge source="iot_node_004" target="iot_node_030" id="33" weight="0.4321771334424682" />
+      <edge source="iot_node_004" target="raza_cnc_hub" id="34" weight="0.9" />
+      <edge source="iot_node_004" target="honeypot_00" id="35" weight="0.6" />
+      <edge source="iot_node_005" target="iot_node_024" id="36" weight="0.6532583717859684" />
+      <edge source="iot_node_005" target="iot_node_028" id="37" weight="0.8889520263061037" />
+      <edge source="iot_node_005" target="iot_node_021" id="38" weight="0.5833698037336157" />
+      <edge source="iot_node_005" target="iot_node_018" id="39" weight="0.44397052662796" />
+      <edge source="iot_node_005" target="iot_node_034" id="40" weight="0.8695522033232277" />
+      <edge source="iot_node_005" target="raza_cnc_hub" id="41" weight="0.9" />
+      <edge source="iot_node_005" target="honeypot_00" id="42" weight="0.6" />
+      <edge source="iot_node_005" target="honeypot_03" id="43" weight="0.6" />
+      <edge source="iot_node_006" target="iot_node_035" id="44" weight="0.5592757281894554" />
+      <edge source="iot_node_006" target="iot_node_029" id="45" weight="0.6800019713282477" />
+      <edge source="iot_node_006" target="iot_node_037" id="46" weight="0.622066249300438" />
+      <edge source="iot_node_006" target="iot_node_014" id="47" weight="0.9796903273320465" />
+      <edge source="iot_node_006" target="iot_node_010" id="48" weight="0.4031347133849135" />
+      <edge source="iot_node_006" target="iot_node_015" id="49" weight="0.7702996934218789" />
+      <edge source="iot_node_006" target="iot_node_033" id="50" weight="0.3999530178602566" />
+      <edge source="iot_node_006" target="iot_node_021" id="51" weight="0.4434942150591853" />
+      <edge source="iot_node_006" target="iot_node_023" id="52" weight="0.4879046122653744" />
+      <edge source="iot_node_006" target="raza_cnc_hub" id="53" weight="0.9" />
+      <edge source="iot_node_006" target="honeypot_01" id="54" weight="0.6" />
+      <edge source="iot_node_006" target="honeypot_03" id="55" weight="0.6" />
+      <edge source="iot_node_006" target="honeypot_04" id="56" weight="0.6" />
+      <edge source="iot_node_007" target="iot_node_021" id="57" weight="0.9568342734651081" />
+      <edge source="iot_node_007" target="iot_node_034" id="58" weight="0.330368592604288" />
+      <edge source="iot_node_007" target="iot_node_023" id="59" weight="0.3447868435207162" />
+      <edge source="iot_node_007" target="iot_node_009" id="60" weight="0.7032436127521191" />
+      <edge source="iot_node_007" target="iot_node_012" id="61" weight="0.42018157979846277" />
+      <edge source="iot_node_007" target="iot_node_015" id="62" weight="0.8300153772218666" />
+      <edge source="iot_node_007" target="raza_cnc_hub" id="63" weight="0.9" />
+      <edge source="iot_node_007" target="honeypot_04" id="64" weight="0.6" />
+      <edge source="iot_node_007" target="honeypot_03" id="65" weight="0.6" />
+      <edge source="iot_node_008" target="iot_node_015" id="66" weight="0.3364819718967607" />
+      <edge source="iot_node_008" target="iot_node_026" id="67" weight="0.49457675925519806" />
+      <edge source="iot_node_008" target="iot_node_016" id="68" weight="0.49790795052201275" />
+      <edge source="iot_node_008" target="iot_node_030" id="69" weight="0.968682302575999" />
+      <edge source="iot_node_008" target="honeypot_02" id="70" weight="0.6" />
+      <edge source="iot_node_009" target="iot_node_012" id="71" weight="0.6819701356895669" />
+      <edge source="iot_node_009" target="iot_node_016" id="72" weight="0.9345428735458601" />
+      <edge source="iot_node_009" target="iot_node_022" id="73" weight="0.774879081486139" />
+      <edge source="iot_node_009" target="honeypot_02" id="74" weight="0.6" />
+      <edge source="iot_node_010" target="iot_node_017" id="75" weight="0.9859799982310238" />
+      <edge source="iot_node_010" target="iot_node_028" id="76" weight="0.807986408314491" />
+      <edge source="iot_node_010" target="iot_node_034" id="77" weight="0.8796291335300839" />
+      <edge source="iot_node_010" target="iot_node_021" id="78" weight="0.4728649653578275" />
+      <edge source="iot_node_010" target="iot_node_025" id="79" weight="0.642289940210959" />
+      <edge source="iot_node_010" target="iot_node_026" id="80" weight="0.6128478573904689" />
+      <edge source="iot_node_010" target="iot_node_035" id="81" weight="0.3643878227429654" />
+      <edge source="iot_node_011" target="iot_node_026" id="82" weight="0.3209800232841919" />
+      <edge source="iot_node_011" target="iot_node_038" id="83" weight="0.7830622096144286" />
+      <edge source="iot_node_011" target="iot_node_035" id="84" weight="0.9686059127809852" />
+      <edge source="iot_node_011" target="iot_node_029" id="85" weight="0.994146686072994" />
+      <edge source="iot_node_011" target="honeypot_00" id="86" weight="0.6" />
+      <edge source="iot_node_012" target="iot_node_014" id="87" weight="0.6416572407988366" />
+      <edge source="iot_node_012" target="iot_node_018" id="88" weight="0.9074244972180481" />
+      <edge source="iot_node_012" target="iot_node_029" id="89" weight="0.8585234469945511" />
+      <edge source="iot_node_012" target="iot_node_024" id="90" weight="0.6605492520246578" />
+      <edge source="iot_node_012" target="iot_node_013" id="91" weight="0.42230859713336094" />
+      <edge source="iot_node_012" target="iot_node_015" id="92" weight="0.9513780081946934" />
+      <edge source="iot_node_012" target="iot_node_021" id="93" weight="0.5273206552634421" />
+      <edge source="iot_node_012" target="iot_node_026" id="94" weight="0.9237261994317125" />
+      <edge source="iot_node_012" target="iot_node_032" id="95" weight="0.37086791505355676" />
+      <edge source="iot_node_012" target="iot_node_037" id="96" weight="0.834199495620009" />
+      <edge source="iot_node_013" target="iot_node_027" id="97" weight="0.3222345143582157" />
+      <edge source="iot_node_013" target="iot_node_021" id="98" weight="0.32451035129679007" />
+      <edge source="iot_node_013" target="iot_node_018" id="99" weight="0.555748446266157" />
+      <edge source="iot_node_013" target="iot_node_038" id="100" weight="0.38693671988329725" />
+      <edge source="iot_node_013" target="honeypot_02" id="101" weight="0.6" />
+      <edge source="iot_node_014" target="iot_node_016" id="102" weight="0.8162416244423569" />
+      <edge source="iot_node_014" target="iot_node_015" id="103" weight="0.6388972994757708" />
+      <edge source="iot_node_014" target="iot_node_026" id="104" weight="0.4113003562952279" />
+      <edge source="iot_node_014" target="iot_node_028" id="105" weight="0.5610845005369843" />
+      <edge source="iot_node_014" target="iot_node_034" id="106" weight="0.6402028307973713" />
+      <edge source="iot_node_014" target="honeypot_01" id="107" weight="0.6" />
+      <edge source="iot_node_015" target="iot_node_027" id="108" weight="0.9779391261591581" />
+      <edge source="iot_node_015" target="iot_node_019" id="109" weight="0.8930154840301048" />
+      <edge source="iot_node_015" target="iot_node_020" id="110" weight="0.3473809474409079" />
+      <edge source="iot_node_015" target="iot_node_029" id="111" weight="0.86726412248099" />
+      <edge source="iot_node_015" target="iot_node_032" id="112" weight="0.5811989926273508" />
+      <edge source="iot_node_016" target="iot_node_036" id="113" weight="0.47879171337848714" />
+      <edge source="iot_node_016" target="iot_node_037" id="114" weight="0.31774087102940113" />
+      <edge source="iot_node_016" target="iot_node_019" id="115" weight="0.5818019943206099" />
+      <edge source="iot_node_016" target="honeypot_04" id="116" weight="0.6" />
+      <edge source="iot_node_016" target="honeypot_03" id="117" weight="0.6" />
+      <edge source="iot_node_017" target="iot_node_020" id="118" weight="0.5542182782166049" />
+      <edge source="iot_node_017" target="iot_node_037" id="119" weight="0.3265782791766732" />
+      <edge source="iot_node_017" target="iot_node_022" id="120" weight="0.7145416788919109" />
+      <edge source="iot_node_017" target="iot_node_030" id="121" weight="0.3077315017082376" />
+      <edge source="iot_node_017" target="iot_node_018" id="122" weight="0.9786149585330097" />
+      <edge source="iot_node_017" target="iot_node_019" id="123" weight="0.9981918069694653" />
+      <edge source="iot_node_017" target="iot_node_024" id="124" weight="0.7924754987394207" />
+      <edge source="iot_node_018" target="iot_node_033" id="125" weight="0.5674785813904252" />
+      <edge source="iot_node_018" target="iot_node_029" id="126" weight="0.45053364780917604" />
+      <edge source="iot_node_018" target="iot_node_032" id="127" weight="0.36992952075009594" />
+      <edge source="iot_node_018" target="iot_node_027" id="128" weight="0.8191267850268691" />
+      <edge source="iot_node_018" target="iot_node_021" id="129" weight="0.676923248801172" />
+      <edge source="iot_node_018" target="iot_node_030" id="130" weight="0.8378759347136289" />
+      <edge source="iot_node_018" target="iot_node_034" id="131" weight="0.8834765176514252" />
+      <edge source="iot_node_018" target="iot_node_039" id="132" weight="0.37013689353925433" />
+      <edge source="iot_node_019" target="iot_node_036" id="133" weight="0.8349530279247874" />
+      <edge source="iot_node_019" target="iot_node_034" id="134" weight="0.5183505636777006" />
+      <edge source="iot_node_019" target="honeypot_03" id="135" weight="0.6" />
+      <edge source="iot_node_019" target="honeypot_02" id="136" weight="0.6" />
+      <edge source="iot_node_020" target="iot_node_029" id="137" weight="0.43075521529924565" />
+      <edge source="iot_node_020" target="iot_node_021" id="138" weight="0.9916336841420539" />
+      <edge source="iot_node_020" target="iot_node_030" id="139" weight="0.7682202261043434" />
+      <edge source="iot_node_020" target="iot_node_026" id="140" weight="0.3509046428597651" />
+      <edge source="iot_node_020" target="iot_node_028" id="141" weight="0.9087433794224529" />
+      <edge source="iot_node_020" target="iot_node_035" id="142" weight="0.6058832050278996" />
+      <edge source="iot_node_020" target="honeypot_03" id="143" weight="0.6" />
+      <edge source="iot_node_020" target="honeypot_02" id="144" weight="0.6" />
+      <edge source="iot_node_020" target="honeypot_04" id="145" weight="0.6" />
+      <edge source="iot_node_021" target="iot_node_034" id="146" weight="0.32643626126570413" />
+      <edge source="iot_node_021" target="honeypot_03" id="147" weight="0.6" />
+      <edge source="iot_node_022" target="iot_node_036" id="148" weight="0.5665820939361276" />
+      <edge source="iot_node_022" target="iot_node_033" id="149" weight="0.41452419640886307" />
+      <edge source="iot_node_022" target="iot_node_038" id="150" weight="0.6993198947099233" />
+      <edge source="iot_node_022" target="iot_node_023" id="151" weight="0.548032562743436" />
+      <edge source="iot_node_022" target="iot_node_039" id="152" weight="0.35279915859311994" />
+      <edge source="iot_node_022" target="honeypot_02" id="153" weight="0.6" />
+      <edge source="iot_node_023" target="iot_node_027" id="154" weight="0.7462001796260498" />
+      <edge source="iot_node_023" target="honeypot_03" id="155" weight="0.6" />
+      <edge source="iot_node_024" target="iot_node_033" id="156" weight="0.9918999778181268" />
+      <edge source="iot_node_024" target="iot_node_034" id="157" weight="0.47437307187732825" />
+      <edge source="iot_node_024" target="iot_node_038" id="158" weight="0.8295971372427329" />
+      <edge source="iot_node_024" target="iot_node_025" id="159" weight="0.6102559644855561" />
+      <edge source="iot_node_024" target="iot_node_028" id="160" weight="0.7320183732660521" />
+      <edge source="iot_node_024" target="iot_node_037" id="161" weight="0.7997006943744815" />
+      <edge source="iot_node_024" target="honeypot_04" id="162" weight="0.6" />
+      <edge source="iot_node_025" target="iot_node_027" id="163" weight="0.7904161660007427" />
+      <edge source="iot_node_025" target="iot_node_029" id="164" weight="0.7327505104856712" />
+      <edge source="iot_node_025" target="iot_node_034" id="165" weight="0.5891712043447918" />
+      <edge source="iot_node_026" target="honeypot_00" id="166" weight="0.6" />
+      <edge source="iot_node_026" target="honeypot_01" id="167" weight="0.6" />
+      <edge source="iot_node_027" target="iot_node_038" id="168" weight="0.4543013769199954" />
+      <edge source="iot_node_027" target="iot_node_033" id="169" weight="0.5762507405384047" />
+      <edge source="iot_node_027" target="iot_node_031" id="170" weight="0.3831025867546925" />
+      <edge source="iot_node_027" target="iot_node_037" id="171" weight="0.34730891174064643" />
+      <edge source="iot_node_027" target="honeypot_01" id="172" weight="0.6" />
+      <edge source="iot_node_027" target="honeypot_02" id="173" weight="0.6" />
+      <edge source="iot_node_027" target="honeypot_00" id="174" weight="0.6" />
+      <edge source="iot_node_028" target="iot_node_029" id="175" weight="0.8170568841554811" />
+      <edge source="iot_node_028" target="honeypot_01" id="176" weight="0.6" />
+      <edge source="iot_node_029" target="iot_node_033" id="177" weight="0.6476765135366087" />
+      <edge source="iot_node_029" target="iot_node_034" id="178" weight="0.8473765026963507" />
+      <edge source="iot_node_030" target="iot_node_038" id="179" weight="0.4114189953216017" />
+      <edge source="iot_node_030" target="iot_node_031" id="180" weight="0.4531396824188143" />
+      <edge source="iot_node_030" target="honeypot_04" id="181" weight="0.6" />
+      <edge source="iot_node_030" target="honeypot_00" id="182" weight="0.6" />
+      <edge source="iot_node_031" target="iot_node_036" id="183" weight="0.48097609675551334" />
+      <edge source="iot_node_031" target="honeypot_01" id="184" weight="0.6" />
+      <edge source="iot_node_032" target="iot_node_038" id="185" weight="0.7192187213032109" />
+      <edge source="iot_node_032" target="iot_node_037" id="186" weight="0.7312969780917478" />
+      <edge source="iot_node_032" target="honeypot_04" id="187" weight="0.6" />
+      <edge source="iot_node_033" target="iot_node_036" id="188" weight="0.777236421436291" />
+      <edge source="iot_node_033" target="iot_node_038" id="189" weight="0.7612033451984035" />
+      <edge source="iot_node_033" target="honeypot_02" id="190" weight="0.6" />
+      <edge source="iot_node_034" target="iot_node_036" id="191" weight="0.4977716871490413" />
+      <edge source="iot_node_035" target="honeypot_00" id="192" weight="0.6" />
+      <edge source="iot_node_035" target="honeypot_03" id="193" weight="0.6" />
+      <edge source="iot_node_035" target="honeypot_01" id="194" weight="0.6" />
+      <edge source="iot_node_036" target="iot_node_038" id="195" weight="0.47117746137050326" />
+      <edge source="iot_node_038" target="honeypot_01" id="196" weight="0.6" />
+      <edge source="iot_node_038" target="honeypot_02" id="197" weight="0.6" />
+      <edge source="iot_node_039" target="honeypot_00" id="198" weight="0.6" />
+      <edge source="iot_node_039" target="honeypot_03" id="199" weight="0.6" />
+    </edges>
+  </graph>
+</gexf>

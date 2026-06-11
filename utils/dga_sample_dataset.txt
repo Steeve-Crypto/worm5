@@ -1,0 +1,8 @@
+# Sample DGA domains generated during Raza simulation runs
+arkb98e3u5x.org
+x1u5n06whwwu7t8.io
+czrdcn6402nr2j.net
+hgy80c2gc1u.org
+5kydzj59w51.net
+e2s0833epalxq.org
+# More can be appended from live runs
